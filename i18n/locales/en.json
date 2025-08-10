@@ -1,0 +1,17 @@
+{
+  "header": {
+    "logoWord": "NuxtCipes",
+    "home": "Home",
+    "about": "About"
+  },
+  "landing": {
+    "title": "Master the Kitchen with Ease: Unleash Your Inner Chef Today!",
+    "description": "Discover recipes helping you to find the easiest way to cook.",
+    "btn": "Browse Recipes"
+  },
+  "recipes": {
+    "title": "Discover, Create, Share",
+    "description": "Check out our most popular recipes!",
+    "recipe": "View"
+  } 
+}
